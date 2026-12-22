@@ -1,23 +1,24 @@
-plugins {
-    id 'com.android.application'
-}
+apply plugin: 'com.android.application'
 
 android {
-    namespace 'com.rtzene.app'
+    namespace 'com.rtzene.overlay'
     compileSdk 35
 
     defaultConfig {
-        applicationId "com.rtzene.app"
+        applicationId 'com.rtzene.overlay'
         minSdk 26
         targetSdk 35
         versionCode 1
-        versionName "1.0.0"
+        versionName '1.0'
     }
 
     buildTypes {
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
         }
     }
 
