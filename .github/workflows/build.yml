@@ -46,20 +46,10 @@ jobs:
           echo "PWD=$(pwd)"
           ls -la
           mkdir -p gradle/wrapper
-          cat > gradle/wrapper/gradle-wrapper.properties <<'EOF'
-distributionBase=GRADLE_USER_HOME
-distributionPath=wrapper/dists
-distributionUrl=https\://services.gradle.org/distributions/gradle-8.9-bin.zip
-zipStoreBase=GRADLE_USER_HOME
-zipStorePath=wrapper/dists
-EOF
+          printf "distributionBase=GRADLE_USER_HOME\ndistributionPath=wrapper/dists\ndistributionUrl=https\\://services.gradle.org/distributions/gradle-8.9-bin.zip\nzipStoreBase=GRADLE_USER_HOME\nzipStorePath=wrapper/dists\n" > gradle/wrapper/gradle-wrapper.properties
           curl -fsSL "https://services.gradle.org/distributions/gradle-8.9-bin.zip" -o /tmp/gradle-8.9.zip
           unzip -qo /tmp/gradle-8.9.zip -d /tmp/gradle-dist
-          /tmp/gradle-dist/gradle-8.9/bin/gradle --no-daemon assembleDebug --console=plain --stacktrace 2>&1 | tee /tmp/gradle.log || {
-            echo "=== RESUMEN DE ERRORES ==="
-            grep -nE "error:|FAILURE:|Execution failed for task|Caused by:" /tmp/gradle.log | tail -n 30
-            exit 1
-          }
+          /tmp/gradle-dist/gradle-8.9/bin/gradle --no-daemon assembleDebug --console=plain --stacktrace
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
