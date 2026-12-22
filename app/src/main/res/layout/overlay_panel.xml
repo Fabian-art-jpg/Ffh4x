@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_glass_card"
+    android:padding="14dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="RT ZENE CONTROL"
+                android:textColor="#00E5FF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnClosePanel"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_input_cyber"
+                android:text="X"
+                android:textColor="#FF2A55" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnToggleCrosshair"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_cyber"
+            android:text="MIRA: ON"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Tamaño mira"
+            android:textColor="#9AA4B2"
+            android:textSize="12sp" />
+
+        <SeekBar
+            android:id="@+id/seekCrosshairSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="90" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grosor trazo"
+            android:textColor="#9AA4B2"
+            android:textSize="12sp" />
+
+        <SeekBar
+            android:id="@+id/seekCrosshairStroke"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="16" />
+
+        <Button
+            android:id="@+id/btnCrosshairColor"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_input_cyber"
+            android:text="COLOR MIRA"
+            android:textColor="#00E5FF" />
+
+        <Button
+            android:id="@+id/btnToggleFov"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input_cyber"
+            android:text="FOV: OFF"
+            android:textColor="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/seekFovRadius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="150" />
+
+        <Button
+            android:id="@+id/btnFovColor"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_input_cyber"
+            android:text="COLOR FOV"
+            android:textColor="#FF2A55" />
+
+        <Button
+            android:id="@+id/btnToggleHud"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input_cyber"
+            android:text="HUD: ON"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tvHudMetrics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="#00E5FF"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tvTrainerStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Precisión: 0.0% · Hits: 0 · Tiempo: 0s"
+            android:textColor="#E2E8F0"
+            android:textSize="12sp" />
+
+        <com.rtzene.app.AimTrainerView
+            android:id="@+id/aimTrainerView"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:layout_marginTop="6dp" />
+
+        <Button
+            android:id="@+id/btnTrainerStart"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_btn_cyan"
+            android:text="INICIAR AIM TRAINER (15s)"
+            android:textColor="#06070A"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>
