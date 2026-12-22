@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="58dp"
+    android:layout_height="58dp"
+    android:background="@drawable/bg_badge_rt"
+    android:gravity="center"
+    android:text="RT"
+    android:textColor="#00E5FF"
+    android:textSize="18sp"
+    android:textStyle="bold" />
