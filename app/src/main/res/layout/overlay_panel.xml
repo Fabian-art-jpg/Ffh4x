@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@drawable/bg_glass_card"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:background="#E612161F"
     android:padding="14dp">
 
     <LinearLayout
@@ -10,139 +10,96 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <LinearLayout
+        <Button
+            android:id="@+id/btnClosePanel"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="RT ZENE CONTROL"
-                android:textColor="#00E5FF"
-                android:textSize="15sp"
-                android:textStyle="bold" />
-
-            <Button
-                android:id="@+id/btnClosePanel"
-                android:layout_width="wrap_content"
-                android:layout_height="36dp"
-                android:background="@drawable/bg_input_cyber"
-                android:text="X"
-                android:textColor="#FF2A55" />
-        </LinearLayout>
+            android:text="Cerrar panel" />
 
         <Button
             android:id="@+id/btnToggleCrosshair"
             android:layout_width="match_parent"
-            android:layout_height="38dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/bg_input_cyber"
-            android:text="MIRA: ON"
-            android:textColor="#FFFFFF" />
-
-        <TextView
-            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
-            android:text="Tamaño mira"
-            android:textColor="#9AA4B2"
-            android:textSize="12sp" />
+            android:layout_marginTop="8dp"
+            android:text="MIRA: OFF" />
 
         <SeekBar
             android:id="@+id/seekCrosshairSize"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:max="90" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Grosor trazo"
-            android:textColor="#9AA4B2"
-            android:textSize="12sp" />
+            android:layout_marginTop="6dp"
+            android:max="100" />
 
         <SeekBar
             android:id="@+id/seekCrosshairStroke"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:max="16" />
+            android:layout_marginTop="6dp"
+            android:max="20" />
 
         <Button
             android:id="@+id/btnCrosshairColor"
             android:layout_width="match_parent"
-            android:layout_height="36dp"
-            android:layout_marginTop="4dp"
-            android:background="@drawable/bg_input_cyber"
-            android:text="COLOR MIRA"
-            android:textColor="#00E5FF" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Color mira" />
 
         <Button
             android:id="@+id/btnToggleFov"
             android:layout_width="match_parent"
-            android:layout_height="38dp"
-            android:layout_marginTop="12dp"
-            android:background="@drawable/bg_input_cyber"
-            android:text="FOV: OFF"
-            android:textColor="#FFFFFF" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="FOV: OFF" />
 
         <SeekBar
             android:id="@+id/seekFovRadius"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
             android:max="150" />
 
         <Button
             android:id="@+id/btnFovColor"
             android:layout_width="match_parent"
-            android:layout_height="36dp"
-            android:layout_marginTop="4dp"
-            android:background="@drawable/bg_input_cyber"
-            android:text="COLOR FOV"
-            android:textColor="#FF2A55" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Color FOV" />
 
         <Button
             android:id="@+id/btnToggleHud"
             android:layout_width="match_parent"
-            android:layout_height="38dp"
-            android:layout_marginTop="12dp"
-            android:background="@drawable/bg_input_cyber"
-            android:text="HUD: ON"
-            android:textColor="#FFFFFF" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="HUD: OFF" />
 
         <TextView
             android:id="@+id/tvHudMetrics"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
-            android:textColor="#00E5FF"
-            android:textSize="11sp" />
+            android:layout_marginTop="4dp"
+            android:text="Hz: -- | FPS: --"
+            android:textColor="#FFFFFF" />
+
+        <View
+            android:id="@+id/aimTrainerView"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:layout_marginTop="10dp"
+            android:background="#22FFFFFF" />
+
+        <Button
+            android:id="@+id/btnTrainerStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Iniciar Aim Trainer" />
 
         <TextView
             android:id="@+id/tvTrainerStats"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="Precisión: 0.0% · Hits: 0 · Tiempo: 0s"
-            android:textColor="#E2E8F0"
-            android:textSize="12sp" />
-
-        <com.rtzene.app.AimTrainerView
-            android:id="@+id/aimTrainerView"
-            android:layout_width="match_parent"
-            android:layout_height="140dp"
-            android:layout_marginTop="6dp" />
-
-        <Button
-            android:id="@+id/btnTrainerStart"
-            android:layout_width="match_parent"
-            android:layout_height="38dp"
-            android:layout_marginTop="8dp"
-            android:background="@drawable/bg_btn_cyan"
-            android:text="INICIAR AIM TRAINER (15s)"
-            android:textColor="#06070A"
-            android:textStyle="bold" />
+            android:layout_marginTop="4dp"
+            android:text="Hits: 0 | Avg: 0ms"
+            android:textColor="#00E5FF" />
     </LinearLayout>
 </ScrollView>
